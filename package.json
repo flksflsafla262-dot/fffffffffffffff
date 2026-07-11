@@ -1,0 +1,14 @@
+{
+  "name": "peruza-rus-lead-gateway",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Hardened PERUZA RUS lead gateway for Telegram and Bitrix24",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "check": "node --check index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

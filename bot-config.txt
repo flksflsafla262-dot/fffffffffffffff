@@ -1,0 +1,14 @@
+# Локальный резерв. На BotHost безопаснее использовать переменные окружения.
+BOT_TOKEN=PASTE_NEW_TELEGRAM_BOT_TOKEN
+CHAT_ID=PASTE_TELEGRAM_CHAT_ID
+ALLOWED_ORIGINS=https://rena-tlt.ru,https://www.rena-tlt.ru
+SITE_ID=peruza-rus-2026
+
+# Bitrix24: вставьте базовый URL входящего вебхука, заканчивающийся на /
+BITRIX24_WEBHOOK=https://YOUR-PORTAL.bitrix24.ru/rest/USER_ID/SECRET/
+BITRIX24_ASSIGNED_BY_ID=
+BITRIX24_SOURCE_ID=WEB
+BITRIX24_STATUS_ID=NEW
+
+TURNSTILE_SECRET=
+PORT=3000
